@@ -35,22 +35,22 @@ openssl verify -CAfile certificate.crt certificate.crt
 ```
 ## My Lab results:
 ### Key-pair Generation
-<img width="1920" height="951" alt="Screenshot_30" src="https://github.com/user-attachments/assets/cb753078-e3bc-4038-a55f-2dffa27666cf" />
+<img width="1920" height="951" alt="Screenshot_30" src="images/Screenshot_30.png" />
 
 ### Extracting public.key
-<img width="1920" height="957" alt="Screenshot_31" src="https://github.com/user-attachments/assets/e8078172-0a0d-4063-b2cb-e5fdfd841a19" />
+<img width="1920" height="957" alt="Screenshot_31" src="images/Screenshot_31.png" />
 
 
 ### Making a CSR
-<img width="1920" height="948" alt="Screenshot_35" src="https://github.com/user-attachments/assets/1c56e6d7-3fb9-49d8-a277-715ba4e4b471" />
+<img width="1920" height="948" alt="Screenshot_35" src="images/Screenshot_35.png" />
 
 
 ### View certificate
-<img width="1920" height="954" alt="Screenshot_36" src="https://github.com/user-attachments/assets/e402a385-b9fa-47e1-afb2-ec9f94455009" />
+<img width="1920" height="954" alt="Screenshot_36" src="images/Screenshot_36.png" />
 
 
 ### Certificate verification
-<img width="1920" height="948" alt="Screenshot_37" src="https://github.com/user-attachments/assets/9961316f-bda5-431a-be3f-fe63fe49ad04" />
+<img width="1920" height="948" alt="Screenshot_37" src="images/Screenshot_37.png" />
 
 
 
